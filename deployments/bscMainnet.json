@@ -1,0 +1,9 @@
+{
+  "network": "bscMainnet",
+  "chainId": 56,
+  "token": "0x4f0ED1f48BEaa4797a62202A21804CaDc2170D6B",
+  "distributor": "0xd7464e43cbf16Db762A650646FA9ddFC343eb5bA",
+  "deployTx": "0xae2c09fc8075efdbd66ddc33b53997a6d344c547326354ec88f33352f69c37a9",
+  "deployBlock": 129140772,
+  "distributionDeadline": 1793281768
+}
