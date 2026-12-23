@@ -60,5 +60,7 @@ the v2 address above.
 - Telegram: [t.me/shopinxchat](https://t.me/shopinxchat)
 
 ## License
+## Development
 
+Smart contract development: [Muhammet Gök](https://github.com/muhammetgk)
 [MIT](LICENSE)
